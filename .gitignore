@@ -1,0 +1,23 @@
+# Secrets and generated state — never commit these
+data/
+*.json.user
+secrets/
+*.pfx
+*.key
+*private-key*.txt
+license.json
+policy.json
+SETUP-LINK.txt
+INTERNET-LINK.txt
+tokens.txt
+trades.jsonl
+trial.json
+decisions.jsonl
+security-events.jsonl
+
+# Build output
+bin/
+obj/
+publish/
+deploy/LicenseTool-linux-x64/
+deploy/portal-publish*/

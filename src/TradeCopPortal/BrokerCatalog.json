@@ -1,0 +1,34 @@
+[
+  {
+    "key": "paper",
+    "label": "Paper simulator (no broker account)",
+    "profile": "paper",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,BTCUSDT",
+    "note": "Best for first feedback. No real money and no MT5 terminal required."
+  },
+  {
+    "key": "hfm-demo",
+    "label": "HFM demo / live",
+    "profile": "hfm-demo",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Requires MT5 desktop logged into HFM with Mt5Bridge.mq5 attached. Confirm the exact server shown in your MT5 terminal."
+  },
+  {
+    "key": "exness",
+    "label": "Exness MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your Exness Personal Area or MT5 login window (for example Exness-MT5Trial9 or Exness-MT5Real12). Symbol suffixes depend on account type: m=Standard, c=Standard Cent, z=Zero, none=Pro/Raw Spread. Confirm the Market Watch name and contract size during onboarding."
+  },
+  {
+    "key": "icmarket",
+    "label": "IC Markets MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your IC credentials email or MT5 terminal (examples include ICMarketsSC-MT5, ICMarketsSC-Demo and ICMarketsAU-Live). Symbol suffixes vary by account; confirm the Market Watch name and contract size during onboarding."
+  }
+]

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>TradeCopBot — Get access</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">TradeCopBot</a><nav><a href="/">Home</a></nav></header>
+  <main class="narrow">
+    <h1>Get your package</h1>
+    <p class="fine">Fields marked * are required. Your device fingerprint is printed when you run <code>tradecopbot.exe</code> once without <code>license.json</code>.</p>
+
+    <form id="signup" class="card">
+      <label>Name *<input id="name" required maxlength="120"></label>
+      <label>Email *<input id="email" type="email" required maxlength="200"></label>
+      <label>Broker *<select id="broker" required></select></label>
+      <label>Device fingerprint *<input id="fingerprint" required maxlength="64" placeholder="e.g. f3ae7c5cf7250315"></label>
+      <label>Plan *<select id="plan" required><option value="demo">Demo — free</option><option value="paid">Paid activation — request</option></select></label>
+      <button class="btn primary" type="submit">Create my package</button>
+    </form>
+
+    <section id="result" class="card hidden">
+      <h2>Your package is ready</h2>
+      <p id="result-note"></p>
+      <a id="download" class="btn primary" href="#">Download installer + signed files</a>
+      <p class="fine">Keep the setup link and token private. If you lose them, contact support.</p>
+    </section>
+
+    <section class="card">
+      <h2>Payment — M-PESA or card</h2>
+      <p>Demo use is free. Paid access activates automatically after Paystack confirms payment. Choose M-PESA for an STK push, pay by local/international debit or credit card, or choose at checkout. We never see your card details or M-PESA PIN.</p>
+      <div class="cta">
+        <button class="btn primary pay-btn" data-method="mpesa">Pay with M-PESA</button>
+        <button class="btn pay-btn" data-method="card">Pay with card</button>
+        <button class="btn pay-btn" data-method="both">Choose at checkout</button>
+      </div>
+      <p id="pay-note" class="fine"></p>
+      <p class="fine">Price: KES 4,900. Payments are processed by Paystack, a Stripe company.</p>
+    </section>
+  </main>
+  <script src="/js/portal.js"></script>
+</body>
+</html>

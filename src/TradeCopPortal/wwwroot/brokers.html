@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Broker setup — TradeCopBot</title>
+  <meta name="description" content="How to choose and confirm your MT5 broker profile for TradeCopBot: HFM, Exness and IC Markets. No MT5 passwords are required.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://tradecop.ai/brokers.html">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">TradeCopBot</a><nav><a href="/">Home</a><a href="/portal.html">Get access</a><a href="/terms.html">Terms</a></nav></header>
+  <main class="narrow">
+    <h1>Broker setup</h1>
+    <p class="fine">Last updated: 29 November 2026. Read this before choosing a broker in the access portal.</p>
+
+    <div class="card">
+      <h2>How it works</h2>
+      <p>TradeCopBot runs on your Windows PC and connects to MetaTrader 5 through the included <code>Mt5Bridge.mq5</code> Expert Advisor. The phone dashboard only controls that local program. <strong>Never give us your MT5 password, broker password or payment PIN.</strong></p>
+      <p>Choose the broker in the portal. Paper simulator needs no broker account. HFM uses the tested <code>hfm-demo</code> profile. Exness and IC Markets use the <code>mt5-custom</code> profile until the exact details of your account are confirmed during onboarding.</p>
+    </div>
+
+    <div class="card">
+      <h2>Before you start</h2>
+      <ul>
+        <li>Install MetaTrader 5 desktop and log in to the account you want to use.</li>
+        <li>Confirm that automated trading is allowed for that account and instrument.</li>
+        <li>In Market Watch, right-click and choose <strong>Show All</strong>, then note the <em>exact</em> symbol name shown by your broker.</li>
+        <li>Open the symbol's contract specification and note its contract size, tick size, tick value, spread, stop level and volume limits.</li>
+        <li>Start with a demo account and verify the connection before considering real use.</li>
+      </ul>
+      <p class="fine">Server names, symbol suffixes and contract specifications below are examples only. Your broker can change them. Always copy the values shown in your own terminal.</p>
+    </div>
+
+    <div class="card">
+      <h2>HFM</h2>
+      <p>Use <code>hfm-demo</code> for the demo profile. The tested demo used server <code>MetaQuotes-Demo</code>, but your terminal may show a different HFM server. Copy the server shown in your own MT5 login window.</p>
+      <p>Common chart names in the catalog are <code>EURUSD</code>, <code>GBPUSD</code>, <code>USDJPY</code>, <code>XAUUSD</code>, <code>US30</code> and <code>NAS100</code>. Confirm the exact Market Watch names and contract sizes before enabling entries.</p>
+    </div>
+
+    <div class="card">
+      <h2>Exness</h2>
+      <p>Use <code>mt5-custom</code>. Copy the exact server from your Exness Personal Area or MT5 login window. Examples seen in Exness documentation include <code>Exness-MT5Trial9</code> and <code>Exness-MT5Real12</code>; these are not a substitute for your own account's server.</p>
+      <p>Exness symbol suffixes depend on account type: <code>m</code> for Standard (for example <code>EURUSDm</code>), <code>c</code> for Standard Cent, <code>z</code> for Zero, and no suffix for Pro or Raw Spread. Some Raw Spread accounts also use <code>-r</code>. Check the exact Market Watch name and contract size in your terminal.</p>
+    </div>
+
+    <div class="card">
+      <h2>IC Markets</h2>
+      <p>Use <code>mt5-custom</code>. Copy the exact server from your IC credentials email or MT5 terminal. Examples by entity include <code>ICMarketsSC-MT5</code>, <code>ICMarketsSC-Demo</code> and <code>ICMarketsAU-Live</code>. The right server depends on the legal entity that holds your account.</p>
+      <p>Symbol suffixes vary by account and instrument. Confirm the exact Market Watch name and contract size rather than assuming a suffix.</p>
+    </div>
+
+    <div class="card">
+      <h2>Still not sure?</h2>
+      <p>If the exact server, symbol name or contract specification is not confirmed, stay on paper or demo. Email <a href="mailto:support@tradecop.ai">support@tradecop.ai</a> with a screenshot of the MT5 symbol specification and the server shown in your terminal. Do not include passwords or account statements.</p>
+      <p class="fine">Brokers are independent third parties. TradeCopBot is not affiliated with them, and a broker profile is not a recommendation to trade that instrument.</p>
+    </div>
+  </main>
+  <footer>© 2026 TradeCopBot. Trading involves risk. See the <a href="/terms.html">terms and risk disclaimer</a>.</footer>
+</body>
+</html>
