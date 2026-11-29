@@ -100,7 +100,7 @@ TRADECOP_PRIVATE_KEY=/opt/tradecop/private/tradecop001-private-key.txt
 Portal__PublicBaseUrl=https://tradecop.ai
 Portal__DataPath=/opt/tradecop/portal-data/users.json
 Portal__BrokerCatalogPath=/opt/tradecop/portal/BrokerCatalog.json
-Portal__UserPackageZip=/opt/tradecop/portal/wwwroot/downloads/TradeCopBot-2.4.0-user-win-x64.zip
+Portal__UserPackageZip=/opt/tradecop/portal/wwwroot/downloads/TradeCopBot-2.5.0-user-win-x64.zip
 ```
 
 Use `sk_test_...` and the test `whsec_...` first. Switch to live keys only after a full test payment.
