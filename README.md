@@ -1,20 +1,31 @@
-# TradeCopBot public site + self-service portal
+# TradeCopBot public site
 
-This folder is intentionally separate from the private `TradeCopBot` repository. Everything here is safe to publish to a public GitHub repo or static host **after** you fill in placeholders and confirm no secrets are present.
+Public landing and download site for **TradeCopBot 2.6.0**, hosted on DigitalOcean App Platform. The trading engine and MetaTrader 5 bridge stay on the owner's Windows PC; this site only publishes documentation and the customer package.
 
 ## Contents
 
-- `src/TradeCopPortal` — ASP.NET Core app that serves the public site and the self-service API.
-- `src/TradeCopPortal/wwwroot` — public landing page, portal, privacy/terms, downloadable user ZIP.
-- `DEPLOY.md` — deployment and Google Search Console steps.
+- `src/TradeCopPortal/wwwroot` — indexable static pages, SEO metadata, `robots.txt`, `sitemap.xml`, and the v2.6 user ZIP.
+- `app.yaml` — DigitalOcean App Platform static-site spec.
+- `tools/Set-SiteUrl.ps1` — replaces `__SITE_BASE_URL__` with the live HTTPS URL before final deploy.
+- `DEPLOY.md` — DigitalOcean setup, Google Search Console steps, and safety checklist.
+- `src/TradeCopPortal/Program.cs` — self-service portal source retained for a later phase; it is not part of the static deployment.
 
-## Never publish here
+## Public package
 
-- `tradecop001-private-key.txt`
-- `license.json`, `policy.json`
-- tokens, setup links, `INTERNET-LINK.txt`
-- `OwnerTools`
-- trade/trial/security ledgers
-- webhook URLs
+Only `TradeCopBot-2.6.0-user-win-x64.zip` is published. Its SHA-256 is:
 
-All of those stay on the operator's private machine/VPS and are passed to the app through environment variables in `DEPLOY.md`.
+```text
+e436da51397b67b397bee9cae511cedf29f0a38f5f554492530b1aa6a1800880
+```
+
+The owner package, `OwnerTools`, licence tool, signed licence/policy files, tokens, private keys and ledgers are never published here.
+
+## Before final deploy
+
+Replace the placeholder base URL, commit and push:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\Set-SiteUrl.ps1 -BaseUrl "https://YOUR-LIVE-URL"
+```
+
+Use the exact HTTPS URL DigitalOcean issues, or your own domain once DNS is configured.

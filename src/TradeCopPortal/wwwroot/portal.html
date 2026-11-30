@@ -17,7 +17,7 @@
       <label>Name *<input id="name" required maxlength="120"></label>
       <label>Email *<input id="email" type="email" required maxlength="200"></label>
       <label>Broker *<select id="broker" required></select></label>
-      <label>Device fingerprint *<input id="fingerprint" required maxlength="64" placeholder="e.g. f3ae7c5cf7250315"></label>
+      <label>Device fingerprint *<input id="fingerprint" required maxlength="64" placeholder="Paste the fingerprint printed by the app"></label>
       <label>Plan *<select id="plan" required><option value="demo">Demo — free</option><option value="paid">Paid activation — request</option></select></label>
       <button class="btn primary" type="submit">Create my package</button>
     </form>
@@ -38,7 +38,7 @@
         <button class="btn pay-btn" data-method="both">Choose at checkout</button>
       </div>
       <p id="pay-note" class="fine"></p>
-      <p class="fine">Price: KES 4,900. Payments are processed by Paystack, a Stripe company.</p>
+      <p class="fine">Demo use is free. Paid access is owner-issued and capped at USD 500. Payment support is enabled only after the owner configures a provider.</p>
     </section>
   </main>
   <script src="/js/portal.js"></script>

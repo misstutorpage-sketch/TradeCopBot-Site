@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TradeCopBot 2.6 features — phone dashboard, chart review, journal and alerts</title>
+  <meta name="description" content="Explore TradeCopBot 2.6 features: phone MT5 dashboard, read-only Analyze market chart hypotheses, SQLite journal, Streamlit dashboard, alerts and pre-login support.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="__SITE_BASE_URL__/features.html">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">TradeCopBot</a><nav><a href="/">Home</a><a href="/faq.html">FAQ</a><a href="/release-notes.html">Release notes</a><a href="/brokers.html">Brokers</a></nav></header>
+  <main>
+    <section class="hero">
+      <h1>What TradeCopBot 2.6 includes</h1>
+      <p>The trading engine and MetaTrader 5 bridge stay on a Windows PC. The phone is a browser-based remote control, not a place where the bot runs.</p>
+    </section>
+
+    <section class="grid3">
+      <article class="card"><h2>Phone control</h2><p>Monitor status, account type, positions, trial state and decisions. Pause automation, place manual demo trades and close positions when allowed by the signed policy.</p></article>
+      <article class="card"><h2>Analyze market</h2><p>Request a read-only chart review using bars already streamed locally. Entry zones, invalidation and scenario targets are labelled as hypotheses with evidence and a disclaimer.</p></article>
+      <article class="card"><h2>No scanner mutation</h2><p>The analysis endpoint never calls the ranking engine and never changes confirmation or payment state. Reviewing a chart cannot open a trade.</p></article>
+      <article class="card"><h2>One configuration file</h2><p><code>appsettings.json</code> holds strategy, symbol, size, limit, analysis, journal, alert, support and payment settings. Credentials are read only from <code>TRADECOP_*</code> environment variables.</p></article>
+      <article class="card"><h2>SQLite journal</h2><p>Signals, orders, decisions, errors, equity snapshots, closed trades, analysis hypotheses and positions are written locally. JSONL journals remain for compatibility and hash-chain auditing.</p></article>
+      <article class="card"><h2>Local dashboard</h2><p>A Streamlit view shows the equity curve, drawdown, open positions, recent trades and analysis hypotheses. It is intended for localhost use only.</p></article>
+      <article class="card"><h2>Phone alerts</h2><p>Telegram and SMTP channels notify trades, errors, limit hits and human-agent support requests. Notice and warning alerts are throttled; error and critical alerts always pass.</p></article>
+      <article class="card"><h2>Support before login</h2><p>The login page offers approved local help and a sanitized agent request. It does not call an external AI provider and never asks for tokens, passwords, private keys or seed phrases.</p></article>
+      <article class="card"><h2>Signed access</h2><p>A device-bound licence and signed operating policy define allowed symbols, size, hours, loss limits, payment activation and roles. Exits bypass entry gates so risk can be reduced.</p></article>
+      <article class="card"><h2>Opportunity ranking</h2><p><code>opportunity-v1</code> ranks setups by observable strength, regime alignment and versioned chart hypotheses. It is descriptive and deterministic, not a prediction.</p></article>
+      <article class="card"><h2>Internet access</h2><p>An outbound HTTPS tunnel lets a phone reach the dashboard without port forwarding or same-Wi-Fi access. The trading engine remains on the owner's Windows PC.</p></article>
+      <article class="card"><h2>Price ceiling</h2><p>Polymorphic AI Bot paid access is capped at <strong>$500</strong>. Startup, the phone payment card and per-user packaging clamp higher configured values.</p></article>
+    </section>
+
+    <section class="card wide">
+      <h2>Download</h2>
+      <p>Get the <a href="/downloads/TradeCopBot-2.6.0-user-win-x64.zip">TradeCopBot 2.6.0 user package for Windows x64</a>. Verify the published SHA-256 hash before running it.</p>
+      <p class="fine">No outcome is guaranteed. Demo first. This is not financial or investment advice.</p>
+    </section>
+  </main>
+  <footer>© 2026 TradeCopBot. Trading risk applies. Not financial or investment advice.</footer>
+</body>
+</html>

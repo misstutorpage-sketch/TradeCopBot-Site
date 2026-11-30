@@ -27,8 +27,8 @@ string Resolve(string key, string fallback)
 
 var dataPath = Resolve("DataPath", "data/users.json");
 var catalogPath = Resolve("BrokerCatalogPath", "BrokerCatalog.json");
-var userPackageZip = Resolve("UserPackageZip", Path.Combine(webRoot, "downloads", "TradeCopBot-2.5.0-user-win-x64.zip"));
-var publicBaseUrl = portal["PublicBaseUrl"] ?? "https://tradecop.ai";
+var userPackageZip = Resolve("UserPackageZip", Path.Combine(webRoot, "downloads", "TradeCopBot-2.6.0-user-win-x64.zip"));
+var publicBaseUrl = portal["PublicBaseUrl"] ?? "__SITE_BASE_URL__";
 
 // Paystack is a Stripe company. It supports Kenya M-PESA (STK push) plus
 // local and international debit/credit cards; Stripe Kenya does not list M-PESA.

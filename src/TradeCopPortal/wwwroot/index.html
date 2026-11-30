@@ -3,53 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>TradeCopBot — Phone-controlled MT5 trading assistant</title>
-  <meta name="description" content="TradeCopBot runs on your Windows PC with MetaTrader 5 and lets you monitor, pause and trade from your phone. Demo first. Paid activation required for real accounts.">
+  <title>TradeCopBot 2.6 — Phone-Controlled MT5 Trading Bot for Windows</title>
+  <meta name="description" content="TradeCopBot 2.6 is a Windows MT5 trading bot controlled from your phone. Download the user package, review demo-first setup, and see Polymorphic AI Bot pricing capped at $500. No outcome is guaranteed.">
   <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://tradecop.ai/">
+  <link rel="canonical" href="__SITE_BASE_URL__/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="__SITE_BASE_URL__/">
+  <meta property="og:title" content="TradeCopBot 2.6 — Phone-Controlled MT5 Trading Bot for Windows">
+  <meta property="og:description" content="Windows-hosted MT5 bot with a phone dashboard, read-only chart review, local journal and demo-first access.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"TradeCopBot","applicationCategory":"FinanceApplication","operatingSystem":"Windows","description":"Phone-controlled MT5 trading assistant with signed licensing, demo trials and paid real-account activation.","offers":{"@type":"AggregateOffer","lowPrice":"0","highPrice":"4900","priceCurrency":"KES","description":"Demo access is free; paid activation is KES 4,900 via M-PESA or card."}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"TradeCopBot","alternateName":["Polymorphic AI Bot","TradeCopBot 2.6"],"applicationCategory":"FinanceApplication","operatingSystem":"Windows x64","softwareVersion":"2.6.0","url":"__SITE_BASE_URL__/","description":"Windows-hosted MetaTrader 5 trading software with a phone browser dashboard, read-only chart hypotheses, local SQLite journal and signed access controls.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Demo access includes five free closed trades. Paid real-account activation is owner-issued and capped at USD 500."}}
   </script>
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="/">TradeCopBot</a>
     <nav>
-      <a href="#features">Features</a>
+      <a href="/features.html">Features</a>
+      <a href="#downloads">Download</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/release-notes.html">Release notes</a>
       <a href="/brokers.html">Brokers</a>
-      <a href="#safety">Safety</a>
       <a href="/portal.html">Get access</a>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <h1>Control your MT5 trading from your phone</h1>
-      <p>TradeCopBot keeps the trading engine on your Windows PC, where MetaTrader 5 and the Expert Advisor belong. Your Android or iPhone browser gets a secure dashboard for monitoring, pausing and placing demo trades.</p>
+      <h1>TradeCopBot 2.6 — phone-controlled MT5 trading on Windows</h1>
+      <p>TradeCopBot runs on your Windows PC next to MetaTrader 5. Your phone gets a browser dashboard for monitoring, pausing and placing demo trades. The public download is the user package; signed licence and policy files are issued by the owner after authorization.</p>
       <div class="cta">
-        <a class="btn primary" href="/portal.html">Get started</a>
-        <a class="btn" href="/downloads/TradeCopBot-2.5.0-user-win-x64.zip">Download Windows package</a>
+        <a class="btn primary" href="#downloads">Download user package</a>
+        <a class="btn" href="/features.html">See features</a>
+        <a class="btn" href="/portal.html">Get access</a>
       </div>
-      <p class="fine">No app store required. No MT4/MT5 mobile EA support needed. The phone is a remote control only.</p>
+      <p class="fine">Demo first: five free closed demo trades. Paid real access is owner-issued and capped at <strong>$500</strong>. Trading can lose money; no outcome is guaranteed.</p>
     </section>
 
     <section id="features" class="grid3">
-      <article class="card"><h2>Phone dashboard</h2><p>Status, MT5 demo check, analysis, decision log, manual entries and close-all — all from a mobile browser.</p></article>
-      <article class="card"><h2>Any internet connection</h2><p>An outbound HTTPS tunnel means no port forwarding, VPN or same-Wi-Fi requirement.</p></article>
-      <article class="card"><h2>Signed access</h2><p>Per-user device fingerprint, signed license and signed policy. Tokens are never sent in server logs.</p></article>
-      <article class="card"><h2>Demo first</h2><p>Free demo trials let you test the flow before paid activation. Upgrade with M-PESA or card. Exits are always allowed.</p></article>
-      <article class="card"><h2>Decision journal</h2><p>Every entry, add, exit and block is recorded locally and can be sent to a trader webhook.</p></article>
-      <article class="card"><h2>Controlled risk</h2><p>Staged entries, automatic loss-margin exit and broker-side protective stops are available.</p></article>
+      <article class="card"><h2>Phone dashboard</h2><p>Status, MT5 account type, pause/resume, manual trades, trial state and decision log from an Android or iPhone browser. No app store install is needed.</p></article>
+      <article class="card"><h2>Analyze market</h2><p>A read-only button draws entry, invalidation and scenario-target hypotheses from bars already streamed locally. It never changes scanner or ranking state and is not a prediction.</p></article>
+      <article class="card"><h2>One config file</h2><p><code>appsettings.json</code> covers symbols, size, limits, analysis, journaling, alerts, support and payments. Secrets stay in <code>TRADECOP_*</code> environment variables.</p></article>
+      <article class="card"><h2>Local journal + dashboard</h2><p>SQLite records signals, orders, decisions, equity, trades and analysis. A local Streamlit dashboard shows the equity curve, open positions and drawdown.</p></article>
+      <article class="card"><h2>Phone alerts</h2><p>Telegram and SMTP notices cover trades, errors, limit hits and human-agent support requests. Error and critical alerts always pass.</p></article>
+      <article class="card"><h2>Login-page support</h2><p>A pre-token help card answers from an approved local knowledge base. It never asks for tokens, passwords, private keys or seed phrases and gives no trading advice.</p></article>
+      <article class="card"><h2>Ranked opportunities</h2><p>Deterministic <code>opportunity-v1</code> ranking describes observable signal strength across symbols. It is not a forecast of which trade will perform best.</p></article>
+      <article class="card"><h2>Controlled risk</h2><p>Staged entries, loss-margin exits, confirmed-shift risk controls and signed policy limits. Risk-reducing exits are always allowed.</p></article>
+      <article class="card"><h2>Polymorphic AI Bot pricing</h2><p>Paid access has a hard <strong>$500</strong> ceiling enforced in code, startup, the phone card and packaging. Any higher configured value is clamped down.</p></article>
+    </section>
+
+    <section id="downloads" class="card wide">
+      <h2>Download TradeCopBot 2.6.0 for Windows</h2>
+      <p>The user package includes the self-contained Windows x64 app, the MT5 bridge EA, the local dashboard and documentation. It does <strong>not</strong> include signed licence or policy files, tokens, private keys or owner tools. The owner issues access files separately.</p>
+      <div class="cta">
+        <a class="btn primary" href="/downloads/TradeCopBot-2.6.0-user-win-x64.zip" download>TradeCopBot-2.6.0-user-win-x64.zip</a>
+        <a class="btn" href="/release-notes.html">Read release notes</a>
+      </div>
+      <p class="fine">SHA-256: <code>e436da51397b67b397bee9cae511cedf29f0a38f5f554492530b1aa6a1800880</code></p>
+      <p class="fine">The owner package and licence tool stay private. Verify the hash before running any downloaded executable.</p>
     </section>
 
     <section id="safety" class="card wide">
-      <h2>Important safety information</h2>
-      <p>Trading involves risk. <strong>No maximum profit or minimum loss is guaranteed.</strong> Demo accounts are strongly recommended before real use. Real accounts require paid activation and a correctly configured MT5 terminal.</p>
+      <h2>Safety and access</h2>
+      <p>Trading involves risk. <strong>No outcome is guaranteed.</strong> Demo accounts are strongly recommended before real use. Real accounts require signed payment activation and a correctly configured MetaTrader 5 terminal. MT4 and the MT4/MT5 mobile apps cannot run the included Expert Advisor.</p>
       <p>TradeCopBot is authorized-use only. Copying, reselling or operating it without permission is prohibited. Check <a href="/brokers.html">broker setup</a> before choosing an account. Read the <a href="/terms.html">terms</a> and <a href="/privacy.html">privacy policy</a>.</p>
     </section>
   </main>
 
-  <footer>© 2026 TradeCopBot. Risk disclaimer applies. Not financial advice.</footer>
+  <footer>© 2026 TradeCopBot. Trading risk applies. Not financial or investment advice.</footer>
 </body>
 </html>

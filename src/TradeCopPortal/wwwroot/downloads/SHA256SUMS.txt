@@ -1,0 +1,4 @@
+e436da51397b67b397bee9cae511cedf29f0a38f5f554492530b1aa6a1800880  TradeCopBot-2.6.0-user-win-x64.zip
+
+The owner package and licence tool are not published on this site.
+Verify with: certutil -hashfile TradeCopBot-2.6.0-user-win-x64.zip SHA256

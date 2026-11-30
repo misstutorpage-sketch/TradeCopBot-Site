@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TradeCopBot 2.6.0 release notes — analysis, journal, alerts and support</title>
+  <meta name="description" content="TradeCopBot 2.6.0 release notes: read-only chart review, SQLite journal, Streamlit dashboard, phone alerts, login support and the $500 price cap.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="__SITE_BASE_URL__/release-notes.html">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">TradeCopBot</a><nav><a href="/">Home</a><a href="/features.html">Features</a><a href="/faq.html">FAQ</a><a href="/brokers.html">Brokers</a></nav></header>
+  <main class="narrow">
+    <section class="hero">
+      <h1>TradeCopBot 2.6.0</h1>
+      <p>Windows x64 release adding an on-demand phone chart review, a local SQLite journal, a simple Streamlit dashboard, phone alerts and a login-page support panel.</p>
+    </section>
+
+    <section class="card">
+      <h2>Highlights</h2>
+      <ul>
+        <li><strong>Analyze market:</strong> read-only chart hypotheses with entry zones, invalidation and scenario targets from already-streamed bars. It never calls the ranking engine.</li>
+        <li><strong>analysis-v1:</strong> each hypothesis carries evidence, regime, setup family, score and a disclaimer. Levels are not predictions.</li>
+        <li><strong>One config file:</strong> <code>appsettings.json</code> covers analysis, journal and alerts alongside existing settings. Secrets remain in <code>TRADECOP_*</code> variables.</li>
+        <li><strong>SQLite journal:</strong> signals, orders, decisions, errors, equity, closed trades, analysis and position snapshots are stored locally.</li>
+        <li><strong>Phone alerts:</strong> Telegram and SMTP channels with throttling and redacted failures.</li>
+        <li><strong>Dashboard:</strong> local equity curve, drawdown, open positions, recent trades and analysis hypotheses.</li>
+        <li><strong>Login support:</strong> local approved knowledge base plus sanitized human-agent requests. No external AI provider is called.</li>
+        <li><strong>Price cap:</strong> Polymorphic AI Bot paid access is hard-capped at <strong>$500</strong> in code, startup, phone UI and packaging.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Download</h2>
+      <p><a class="btn primary" href="/downloads/TradeCopBot-2.6.0-user-win-x64.zip" download>TradeCopBot-2.6.0-user-win-x64.zip</a></p>
+      <p class="fine">SHA-256: <code>e436da51397b67b397bee9cae511cedf29f0a38f5f554492530b1aa6a1800880</code></p>
+      <p class="fine">The owner package and licence tool are not published here.</p>
+    </section>
+
+    <section class="card">
+      <h2>Verification summary</h2>
+      <p>The release line reports 269 automated tests passed, a price-cap smoke test that clamped a higher configured value to $500, a read-only analysis smoke test, a support smoke test and package verification with no credentials or private ledgers.</p>
+    </section>
+
+    <section class="card">
+      <h2>Known limitations</h2>
+      <p>Chart levels are descriptive hypotheses, not future best entries or exits. Streamlit is local-only and unauthenticated. Real MT5/HFM demo validation still needs a verified account, server, suffix and contract specifications. Trading can lose money; no outcome is guaranteed.</p>
+    </section>
+
+    <p class="fine"><a href="/">Back to TradeCopBot home</a>. Trading risk applies. Not financial or investment advice.</p>
+  </main>
+  <footer>© 2026 TradeCopBot. Trading risk applies. Not financial or investment advice.</footer>
+</body>
+</html>
