@@ -8,27 +8,115 @@
     "note": "Best for first feedback. No real money and no MT5 terminal required."
   },
   {
-    "key": "hfm-demo",
-    "label": "HFM demo / live",
-    "profile": "hfm-demo",
-    "symbol": "EURUSD",
-    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
-    "note": "Requires MT5 desktop logged into HFM with Mt5Bridge.mq5 attached. Confirm the exact server shown in your MT5 terminal."
-  },
-  {
     "key": "exness",
     "label": "Exness MT5",
     "profile": "mt5-custom",
     "symbol": "EURUSD",
     "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
-    "note": "Copy the exact server from your Exness Personal Area or MT5 login window (for example Exness-MT5Trial9 or Exness-MT5Real12). Symbol suffixes depend on account type: m=Standard, c=Standard Cent, z=Zero, none=Pro/Raw Spread. Confirm the Market Watch name and contract size during onboarding."
+    "note": "Copy the exact server from your Exness Personal Area or MT5 login window. Symbol suffixes depend on account type; confirm the Market Watch name and contract size before enabling entries."
   },
   {
-    "key": "icmarket",
+    "key": "pepperstone",
+    "label": "Pepperstone MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your Pepperstone secure client area or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "hfm",
+    "label": "HFM MT5",
+    "profile": "hfm-demo",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Use the HFM demo/live server shown in your MT5 terminal. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "fxpesa",
+    "label": "FXPesa MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your FXPesa account dashboard or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "xm",
+    "label": "XM MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your XM members area or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "icmarkets",
     "label": "IC Markets MT5",
     "profile": "mt5-custom",
     "symbol": "EURUSD",
     "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
-    "note": "Copy the exact server from your IC credentials email or MT5 terminal (examples include ICMarketsSC-MT5, ICMarketsSC-Demo and ICMarketsAU-Live). Symbol suffixes vary by account; confirm the Market Watch name and contract size during onboarding."
+    "note": "Copy the exact server from your IC Markets credentials email or MT5 terminal. Symbol suffixes vary by account; confirm the Market Watch name and contract size before enabling entries."
+  },
+  {
+    "key": "avatrade",
+    "label": "AvaTrade MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your AvaTrade account or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "scope",
+    "label": "Scope Markets MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your Scope Markets account or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "exinity-fxtm",
+    "label": "Exinity / FXTM MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your FXTM/Exinity account or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "windsor",
+    "label": "Windsor Brokers MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your Windsor Brokers account or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "ingot",
+    "label": "Ingot Brokers MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your Ingot Brokers account or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "fpmarkets",
+    "label": "FP Markets MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your FP Markets secure client area or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "admirals",
+    "label": "Admirals MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your Admirals dashboard or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
+  },
+  {
+    "key": "anzo",
+    "label": "Anzo Capital MT5",
+    "profile": "mt5-custom",
+    "symbol": "EURUSD",
+    "symbols": "EURUSD,GBPUSD,USDJPY,XAUUSD,US30,NAS100",
+    "note": "Copy the exact server from your Anzo Capital account or MT5 login window. Confirm the exact Market Watch symbol name and contract size before enabling entries."
   }
 ]
